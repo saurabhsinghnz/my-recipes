@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Recipes | Home Cooking Collection</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">My Recipes<span>.</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#recipes">Recipes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">THE HOME COOK'S COLLECTION</p>
+      <h1>Good food.<br>Made at home.</h1>
+      <p>Simple recipes, bold flavours and meals worth making again.</p>
+    </section>
+
+    <section class="recipe-section" id="recipes">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2>Latest recipes</h2>
+        </div>
+        <span id="recipe-count">1 recipe</span>
+      </div>
+
+      <div class="search-container">
+        <input
+          type="search"
+          id="recipe-search"
+          placeholder="Search recipes..."
+          aria-label="Search recipes"
+        >
+      </div>
+
+      <div class="recipe-grid" id="recipe-grid">
+
+        <article class="recipe-card" data-search="indian chicken dhaba masala curry spicy quick">
+          <a href="recipes/dhaba-chicken-masala.html">
+            <div class="recipe-card-image">
+              <span>🍛</span>
+              <span class="card-category">INDIAN</span>
+            </div>
+            <div class="recipe-card-content">
+              <div class="card-meta">
+                <span>30 MINUTES</span>
+                <span>MEDIUM</span>
+              </div>
+              <h3>Quick Dhaba-style Chicken Masala</h3>
+              <p>Rich onion-tomato gravy, aromatic spices, butter and kasuri methi.</p>
+              <span class="read-recipe">View recipe →</span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+
+      <p id="no-results" hidden>No recipes found. Try another search.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with ❤️ and a love for good food.</p>
+  </footer>
+
+</body>
+</html>
